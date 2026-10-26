@@ -1,5 +1,6 @@
 ### Documentation
 - [Home](Home)
+- [Name Origin](Name-Origin)
 - [Architecture](Architecture)
 - [Bug Reporting & Reproduction](Bug-Reporting-and-Reproduction)
 - [Ticketing & HITL Gateway](Ticketing-and-HITL-Gateway)
